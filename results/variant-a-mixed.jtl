@@ -1,0 +1,151 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1763228416473,32,GET /api/items?page,200,OK,Mixed – 100 Threads 2-2,text,true,,17640,144,1,1,http://localhost:8081/api/items?page=42&size=50,32,0,10
+1763228416892,19,GET /api/items?page,200,OK,Mixed – 50 Threads 1-2,text,true,,18014,144,1,2,http://localhost:8081/api/items?page=14&size=50,19,0,1
+1763228417847,22,GET /api/items?page,200,OK,Mixed – 100 Threads 2-4,text,true,,17995,144,2,3,http://localhost:8081/api/items?page=75&size=50,22,0,1
+1763228417914,178,POST /api/items,400,Bad Request,Mixed – 100 Threads 2-3,text,false,,444,1215,1,2,http://localhost:8081/api/items,178,0,74
+1763228418152,7,POST /api/items,400,Bad Request,Mixed – 50 Threads 1-3,text,false,,444,1215,1,1,http://localhost:8081/api/items,7,0,2
+1763228418791,12,PUT /api/items/{id},400,Bad Request,Mixed – 100 Threads 2-6,text,false,,444,1216,1,1,http://localhost:8081/api/items/9,12,0,5
+1763228419152,80,DELETE /api/items/{id},415,Unsupported Media Type,Mixed – 100 Threads 2-6,,false,,197,216,2,3,http://localhost:8081/api/items/9,80,0,2
+1763228419461,27,GET /api/items?page,200,OK,Mixed – 50 Threads 1-4,text,true,,17833,144,1,3,http://localhost:8081/api/items?page=13&size=50,27,0,2
+1763228419636,20,GET /api/items?page,200,OK,Mixed – 100 Threads 2-7,text,true,,17348,144,2,2,http://localhost:8081/api/items?page=21&size=50,19,0,1
+1763228419537,126,POST /api/categories,400,Bad Request,Mixed – 100 Threads 2-6,text,false,,559,1387,1,1,http://localhost:8081/api/categories,125,0,0
+1763228420170,12,POST /api/items,400,Bad Request,Mixed – 100 Threads 2-8,text,false,,444,1215,2,2,http://localhost:8081/api/items,11,0,4
+1763228420183,11,PUT /api/categories/{id},400,Bad Request,Mixed – 100 Threads 2-6,text,false,,559,1388,1,1,http://localhost:8081/api/categories/9,11,0,3
+1763228420528,29,GET /api/items?page,200,OK,Mixed – 100 Threads 2-9,text,true,,17773,144,1,1,http://localhost:8081/api/items?page=71&size=50,28,0,2
+1763228421805,11,PUT /api/items/{id},400,Bad Request,Mixed – 50 Threads 1-6,text,false,,444,1217,1,1,http://localhost:8081/api/items/16,11,0,3
+1763228422150,8,DELETE /api/items/{id},415,Unsupported Media Type,Mixed – 50 Threads 1-6,,false,,197,217,1,2,http://localhost:8081/api/items/16,8,0,2
+1763228422466,9,POST /api/categories,400,Bad Request,Mixed – 50 Threads 1-6,text,false,,559,1387,1,2,http://localhost:8081/api/categories,9,0,0
+1763228422539,27,GET /api/items?page,200,OK,Mixed – 100 Threads 2-12,text,true,,18203,144,1,2,http://localhost:8081/api/items?page=26&size=50,27,0,2
+1763228423029,6,PUT /api/categories/{id},400,Bad Request,Mixed – 50 Threads 1-6,text,false,,559,1389,2,3,http://localhost:8081/api/categories/16,6,0,2
+1763228423210,31,GET /api/items?page,200,OK,Mixed – 50 Threads 1-7,text,true,,17867,144,1,2,http://localhost:8081/api/items?page=39&size=50,30,0,2
+1763228423302,6,POST /api/items,400,Bad Request,Mixed – 100 Threads 2-13,text,false,,444,1215,2,2,http://localhost:8081/api/items,5,0,1
+1763228423575,19,GET /api/items?page,200,OK,Mixed – 100 Threads 2-14,text,true,,17392,143,1,1,http://localhost:8081/api/items?page=2&size=50,19,0,1
+1763228424350,7,POST /api/items,400,Bad Request,Mixed – 50 Threads 1-8,text,false,,444,1215,1,1,http://localhost:8081/api/items,6,0,1
+1763228424853,11,PUT /api/items/{id},400,Bad Request,Mixed – 100 Threads 2-16,text,false,,444,1217,1,1,http://localhost:8081/api/items/24,10,0,3
+1763228425358,19,GET /api/items?page,200,OK,Mixed – 100 Threads 2-17,text,true,,17642,144,2,3,http://localhost:8081/api/items?page=35&size=50,19,0,1
+1763228425390,5,DELETE /api/items/{id},415,Unsupported Media Type,Mixed – 100 Threads 2-16,,false,,197,217,1,2,http://localhost:8081/api/items/24,5,0,1
+1763228425662,25,GET /api/items?page,200,OK,Mixed – 50 Threads 1-9,text,true,,18122,144,1,3,http://localhost:8081/api/items?page=50&size=50,25,0,1
+1763228425855,11,POST /api/categories,400,Bad Request,Mixed – 100 Threads 2-16,text,false,,559,1387,2,2,http://localhost:8081/api/categories,11,0,0
+1763228426219,11,POST /api/items,400,Bad Request,Mixed – 100 Threads 2-18,text,false,,444,1215,2,3,http://localhost:8081/api/items,11,0,4
+1763228426472,11,PUT /api/categories/{id},400,Bad Request,Mixed – 100 Threads 2-16,text,false,,559,1389,2,2,http://localhost:8081/api/categories/24,11,0,3
+1763228426495,28,GET /api/items?page,200,OK,Mixed – 100 Threads 2-19,text,true,,17775,144,1,1,http://localhost:8081/api/items?page=62&size=50,28,0,2
+1763228428713,23,GET /api/items?page,200,OK,Mixed – 100 Threads 2-22,text,true,,17124,144,2,3,http://localhost:8081/api/items?page=53&size=50,23,0,1
+1763228429122,28,GET /api/items?page,200,OK,Mixed – 50 Threads 1-12,text,true,,17387,144,1,2,http://localhost:8081/api/items?page=83&size=50,28,0,1
+1763228429244,12,POST /api/items,400,Bad Request,Mixed – 100 Threads 2-23,text,false,,444,1215,1,1,http://localhost:8081/api/items,12,0,3
+1763228429692,24,GET /api/items?page,200,OK,Mixed – 100 Threads 2-24,text,true,,17694,144,1,1,http://localhost:8081/api/items?page=30&size=50,24,0,1
+1763228430388,32,POST /api/items,400,Bad Request,Mixed – 50 Threads 1-13,text,false,,444,1215,1,1,http://localhost:8081/api/items,31,0,3
+1763228431163,19,PUT /api/items/{id},400,Bad Request,Mixed – 100 Threads 2-26,text,false,,444,1217,2,3,http://localhost:8081/api/items/39,18,0,3
+1763228431317,98,GET /api/items?page,200,OK,Mixed – 50 Threads 1-14,text,true,,17931,144,1,3,http://localhost:8081/api/items?page=60&size=50,98,0,2
+1763228431687,27,GET /api/items?page,200,OK,Mixed – 100 Threads 2-27,text,true,,17337,144,3,3,http://localhost:8081/api/items?page=56&size=50,27,0,1
+1763228431810,15,DELETE /api/items/{id},415,Unsupported Media Type,Mixed – 100 Threads 2-26,,false,,197,217,2,2,http://localhost:8081/api/items/39,15,0,2
+1763228432090,11,POST /api/items,400,Bad Request,Mixed – 100 Threads 2-28,text,false,,444,1215,2,2,http://localhost:8081/api/items,11,0,3
+1763228432516,11,POST /api/categories,400,Bad Request,Mixed – 100 Threads 2-26,text,false,,559,1387,2,2,http://localhost:8081/api/categories,11,0,0
+1763228432910,50,GET /api/items?page,200,OK,Mixed – 100 Threads 2-29,text,true,,17608,144,2,2,http://localhost:8081/api/items?page=36&size=50,49,0,2
+1763228433148,12,PUT /api/categories/{id},400,Bad Request,Mixed – 100 Threads 2-26,text,false,,559,1389,1,1,http://localhost:8081/api/categories/39,11,0,2
+1763228433764,9,PUT /api/items/{id},400,Bad Request,Mixed – 50 Threads 1-16,text,false,,444,1217,1,1,http://localhost:8081/api/items/46,8,0,3
+1763228434122,8,DELETE /api/items/{id},415,Unsupported Media Type,Mixed – 50 Threads 1-16,,false,,197,217,1,2,http://localhost:8081/api/items/46,8,0,1
+1763228434694,18,GET /api/items?page,200,OK,Mixed – 100 Threads 2-32,text,true,,16851,144,2,4,http://localhost:8081/api/items?page=94&size=50,18,0,1
+1763228434748,9,POST /api/categories,400,Bad Request,Mixed – 50 Threads 1-16,text,false,,559,1387,2,3,http://localhost:8081/api/categories,8,0,0
+1763228434915,10,POST /api/items,400,Bad Request,Mixed – 100 Threads 2-33,text,false,,444,1215,1,3,http://localhost:8081/api/items,10,0,3
+1763228435138,8,PUT /api/categories/{id},400,Bad Request,Mixed – 50 Threads 1-16,text,false,,559,1389,2,2,http://localhost:8081/api/categories/46,8,0,2
+1763228435219,32,GET /api/items?page,200,OK,Mixed – 50 Threads 1-17,text,true,,18376,144,1,1,http://localhost:8081/api/items?page=91&size=50,31,0,2
+1763228435634,27,GET /api/items?page,200,OK,Mixed – 100 Threads 2-34,text,true,,17894,144,1,1,http://localhost:8081/api/items?page=28&size=50,27,0,2
+1763228436520,13,POST /api/items,400,Bad Request,Mixed – 50 Threads 1-18,text,false,,444,1215,1,2,http://localhost:8081/api/items,13,0,4
+1763228437007,11,PUT /api/items/{id},400,Bad Request,Mixed – 100 Threads 2-36,text,false,,444,1217,1,1,http://localhost:8081/api/items/54,11,0,3
+1763228437346,18,GET /api/items?page,200,OK,Mixed – 100 Threads 2-37,text,true,,17729,144,2,3,http://localhost:8081/api/items?page=59&size=50,18,0,1
+1763228437657,20,GET /api/items?page,200,OK,Mixed – 50 Threads 1-19,text,true,,16595,143,1,3,http://localhost:8081/api/items?page=4&size=50,20,0,1
+1763228437698,7,DELETE /api/items/{id},415,Unsupported Media Type,Mixed – 100 Threads 2-36,,false,,197,217,2,2,http://localhost:8081/api/items/54,7,0,0
+1763228437992,5,POST /api/categories,400,Bad Request,Mixed – 100 Threads 2-36,text,false,,559,1387,2,2,http://localhost:8081/api/categories,5,0,0
+1763228438292,10,POST /api/items,400,Bad Request,Mixed – 100 Threads 2-38,text,false,,444,1215,3,3,http://localhost:8081/api/items,10,0,2
+1763228438354,10,PUT /api/categories/{id},400,Bad Request,Mixed – 100 Threads 2-36,text,false,,559,1389,2,2,http://localhost:8081/api/categories/54,9,0,3
+1763228438896,22,GET /api/items?page,200,OK,Mixed – 100 Threads 2-39,text,true,,17789,144,1,1,http://localhost:8081/api/items?page=29&size=50,22,0,2
+1763228440550,26,GET /api/items?page,200,OK,Mixed – 100 Threads 2-42,text,true,,16851,144,1,1,http://localhost:8081/api/items?page=94&size=50,26,0,2
+1763228440973,10,POST /api/items,400,Bad Request,Mixed – 100 Threads 2-43,text,false,,444,1215,1,2,http://localhost:8081/api/items,9,0,2
+1763228441160,23,GET /api/items?page,200,OK,Mixed – 50 Threads 1-22,text,true,,17975,144,1,1,http://localhost:8081/api/items?page=11&size=50,23,0,2
+1763228441761,25,GET /api/items?page,200,OK,Mixed – 100 Threads 2-44,text,true,,17201,144,1,1,http://localhost:8081/api/items?page=55&size=50,25,0,2
+1763228442294,11,POST /api/items,400,Bad Request,Mixed – 50 Threads 1-23,text,false,,444,1215,1,1,http://localhost:8081/api/items,11,0,3
+1763228442844,7,PUT /api/items/{id},400,Bad Request,Mixed – 100 Threads 2-46,text,false,,444,1217,1,1,http://localhost:8081/api/items/69,7,0,2
+1763228443426,27,GET /api/items?page,200,OK,Mixed – 50 Threads 1-24,text,true,,17167,144,1,3,http://localhost:8081/api/items?page=51&size=50,27,0,3
+1763228443516,8,DELETE /api/items/{id},415,Unsupported Media Type,Mixed – 100 Threads 2-46,,false,,197,217,2,2,http://localhost:8081/api/items/69,8,0,2
+1763228443738,31,GET /api/items?page,200,OK,Mixed – 100 Threads 2-47,text,true,,17953,144,3,3,http://localhost:8081/api/items?page=98&size=50,31,0,1
+1763228444087,11,POST /api/items,400,Bad Request,Mixed – 100 Threads 2-48,text,false,,444,1215,2,2,http://localhost:8081/api/items,10,0,3
+1763228444171,9,POST /api/categories,400,Bad Request,Mixed – 100 Threads 2-46,text,false,,559,1387,1,1,http://localhost:8081/api/categories,8,0,0
+1763228444779,10,PUT /api/categories/{id},400,Bad Request,Mixed – 100 Threads 2-46,text,false,,559,1389,2,2,http://localhost:8081/api/categories/69,10,0,2
+1763228444845,28,GET /api/items?page,200,OK,Mixed – 100 Threads 2-49,text,true,,18392,144,1,1,http://localhost:8081/api/items?page=40&size=50,28,0,2
+1763228445672,12,PUT /api/items/{id},400,Bad Request,Mixed – 50 Threads 1-26,text,false,,444,1217,1,1,http://localhost:8081/api/items/76,11,0,3
+1763228445964,8,DELETE /api/items/{id},415,Unsupported Media Type,Mixed – 50 Threads 1-26,,false,,197,217,1,1,http://localhost:8081/api/items/76,8,0,2
+1763228446358,9,POST /api/categories,400,Bad Request,Mixed – 50 Threads 1-26,text,false,,559,1387,1,2,http://localhost:8081/api/categories,8,0,0
+1763228446721,27,GET /api/items?page,200,OK,Mixed – 100 Threads 2-52,text,true,,18788,144,2,4,http://localhost:8081/api/items?page=32&size=50,27,0,2
+1763228446929,19,GET /api/items?page,200,OK,Mixed – 50 Threads 1-27,text,true,,18014,144,2,3,http://localhost:8081/api/items?page=14&size=50,19,0,1
+1763228446949,6,PUT /api/categories/{id},400,Bad Request,Mixed – 50 Threads 1-26,text,false,,559,1389,1,2,http://localhost:8081/api/categories/76,6,0,1
+1763228446955,5,POST /api/items,400,Bad Request,Mixed – 100 Threads 2-53,text,false,,444,1215,1,1,http://localhost:8081/api/items,5,0,1
+1763228447861,20,GET /api/items?page,200,OK,Mixed – 100 Threads 2-54,text,true,,17951,144,1,2,http://localhost:8081/api/items?page=95&size=50,20,0,1
+1763228448409,9,POST /api/items,400,Bad Request,Mixed – 50 Threads 1-28,text,false,,444,1215,1,1,http://localhost:8081/api/items,9,0,2
+1763228448800,10,PUT /api/items/{id},400,Bad Request,Mixed – 100 Threads 2-56,text,false,,444,1217,1,1,http://localhost:8081/api/items/84,10,0,3
+1763228449239,8,DELETE /api/items/{id},415,Unsupported Media Type,Mixed – 100 Threads 2-56,,false,,197,217,2,3,http://localhost:8081/api/items/84,8,0,2
+1763228449616,22,GET /api/items?page,200,OK,Mixed – 50 Threads 1-29,text,true,,16624,143,1,3,http://localhost:8081/api/items?page=1&size=50,22,0,1
+1763228449750,25,GET /api/items?page,200,OK,Mixed – 100 Threads 2-57,text,true,,17473,144,3,3,http://localhost:8081/api/items?page=24&size=50,25,0,2
+1763228449855,8,POST /api/categories,400,Bad Request,Mixed – 100 Threads 2-56,text,false,,559,1387,2,2,http://localhost:8081/api/categories,8,0,0
+1763228450022,11,POST /api/items,400,Bad Request,Mixed – 100 Threads 2-58,text,false,,444,1215,2,2,http://localhost:8081/api/items,11,0,3
+1763228450372,10,PUT /api/categories/{id},400,Bad Request,Mixed – 100 Threads 2-56,text,false,,559,1389,2,2,http://localhost:8081/api/categories/84,10,0,3
+1763228450707,26,GET /api/items?page,200,OK,Mixed – 100 Threads 2-59,text,true,,18216,144,1,1,http://localhost:8081/api/items?page=41&size=50,26,0,2
+1763228452746,14,GET /api/items?page,200,OK,Mixed – 100 Threads 2-62,text,true,,17662,143,2,3,http://localhost:8081/api/items?page=0&size=50,14,0,0
+1763228453068,7,POST /api/items,400,Bad Request,Mixed – 100 Threads 2-63,text,false,,444,1215,1,2,http://localhost:8081/api/items,7,0,2
+1763228453141,22,GET /api/items?page,200,OK,Mixed – 50 Threads 1-32,text,true,,17856,144,1,1,http://localhost:8081/api/items?page=57&size=50,22,0,1
+1763228453677,30,GET /api/items?page,200,OK,Mixed – 100 Threads 2-64,text,true,,17759,144,1,1,http://localhost:8081/api/items?page=45&size=50,29,0,1
+1763228454185,10,POST /api/items,400,Bad Request,Mixed – 50 Threads 1-33,text,false,,444,1215,1,1,http://localhost:8081/api/items,9,0,3
+1763228455097,11,PUT /api/items/{id},400,Bad Request,Mixed – 100 Threads 2-66,text,false,,444,1217,2,3,http://localhost:8081/api/items/99,11,0,3
+1763228455429,7,DELETE /api/items/{id},415,Unsupported Media Type,Mixed – 100 Threads 2-66,,false,,197,217,2,3,http://localhost:8081/api/items/99,7,0,1
+1763228455454,19,GET /api/items?page,200,OK,Mixed – 50 Threads 1-34,text,true,,17940,144,1,3,http://localhost:8081/api/items?page=54&size=50,18,0,1
+1763228455683,29,GET /api/items?page,200,OK,Mixed – 100 Threads 2-67,text,true,,17688,144,3,3,http://localhost:8081/api/items?page=38&size=50,29,0,2
+1763228456004,11,POST /api/categories,400,Bad Request,Mixed – 100 Threads 2-66,text,false,,559,1387,2,2,http://localhost:8081/api/categories,10,0,0
+1763228456207,9,POST /api/items,400,Bad Request,Mixed – 100 Threads 2-68,text,false,,444,1215,2,2,http://localhost:8081/api/items,9,0,3
+1763228456282,10,PUT /api/categories/{id},400,Bad Request,Mixed – 100 Threads 2-66,text,false,,559,1389,2,2,http://localhost:8081/api/categories/99,9,0,2
+1763228456603,35,GET /api/items?page,200,OK,Mixed – 100 Threads 2-69,text,true,,17818,144,1,1,http://localhost:8081/api/items?page=90&size=50,35,0,2
+1763228458066,12,PUT /api/items/{id},400,Bad Request,Mixed – 50 Threads 1-36,text,false,,444,1218,1,2,http://localhost:8081/api/items/106,11,0,2
+1763228458573,25,GET /api/items?page,200,OK,Mixed – 100 Threads 2-72,text,true,,18046,144,1,2,http://localhost:8081/api/items?page=99&size=50,25,0,1
+1763228458661,10,DELETE /api/items/{id},415,Unsupported Media Type,Mixed – 50 Threads 1-36,,false,,197,218,2,3,http://localhost:8081/api/items/106,10,0,3
+1763228458966,10,POST /api/items,400,Bad Request,Mixed – 100 Threads 2-73,text,false,,444,1215,1,3,http://localhost:8081/api/items,10,0,3
+1763228459195,9,POST /api/categories,400,Bad Request,Mixed – 50 Threads 1-36,text,false,,559,1387,2,2,http://localhost:8081/api/categories,9,0,0
+1763228459284,25,GET /api/items?page,200,OK,Mixed – 50 Threads 1-37,text,true,,17366,144,2,3,http://localhost:8081/api/items?page=61&size=50,25,0,2
+1763228459443,11,PUT /api/categories/{id},400,Bad Request,Mixed – 50 Threads 1-36,text,false,,559,1390,1,2,http://localhost:8081/api/categories/106,11,0,3
+1763228459708,26,GET /api/items?page,200,OK,Mixed – 100 Threads 2-74,text,true,,18355,144,1,1,http://localhost:8081/api/items?page=31&size=50,26,0,2
+1763228460262,12,POST /api/items,400,Bad Request,Mixed – 50 Threads 1-38,text,false,,444,1215,1,1,http://localhost:8081/api/items,12,0,4
+1763228460972,9,PUT /api/items/{id},400,Bad Request,Mixed – 100 Threads 2-76,text,false,,444,1218,1,1,http://localhost:8081/api/items/114,9,0,2
+1763228461512,8,DELETE /api/items/{id},415,Unsupported Media Type,Mixed – 100 Threads 2-76,,false,,197,218,2,3,http://localhost:8081/api/items/114,8,0,2
+1763228461513,27,GET /api/items?page,200,OK,Mixed – 100 Threads 2-77,text,true,,17330,144,2,3,http://localhost:8081/api/items?page=25&size=50,27,0,1
+1763228461595,28,GET /api/items?page,200,OK,Mixed – 50 Threads 1-39,text,true,,17894,144,1,2,http://localhost:8081/api/items?page=28&size=50,28,0,2
+1763228461935,8,POST /api/categories,400,Bad Request,Mixed – 100 Threads 2-76,text,false,,559,1387,2,2,http://localhost:8081/api/categories,8,0,0
+1763228462190,13,POST /api/items,400,Bad Request,Mixed – 100 Threads 2-78,text,false,,444,1215,2,2,http://localhost:8081/api/items,13,0,4
+1763228462218,7,PUT /api/categories/{id},400,Bad Request,Mixed – 100 Threads 2-76,text,false,,559,1390,1,1,http://localhost:8081/api/categories/114,7,0,2
+1763228462751,25,GET /api/items?page,200,OK,Mixed – 100 Threads 2-79,text,true,,17392,143,1,1,http://localhost:8081/api/items?page=2&size=50,25,0,1
+1763228464550,92,GET /api/items?page,200,OK,Mixed – 100 Threads 2-82,text,true,,17131,144,1,2,http://localhost:8081/api/items?page=64&size=50,92,0,2
+1763228465121,10,POST /api/items,400,Bad Request,Mixed – 100 Threads 2-83,text,false,,444,1215,1,2,http://localhost:8081/api/items,10,0,3
+1763228465307,23,GET /api/items?page,200,OK,Mixed – 50 Threads 1-42,text,true,,18113,144,1,2,http://localhost:8081/api/items?page=76&size=50,23,0,2
+1763228465837,24,GET /api/items?page,200,OK,Mixed – 100 Threads 2-84,text,true,,18401,144,1,2,http://localhost:8081/api/items?page=15&size=50,24,0,1
+1763228466492,8,POST /api/items,400,Bad Request,Mixed – 50 Threads 1-43,text,false,,444,1215,1,2,http://localhost:8081/api/items,7,0,2
+1763228466814,9,PUT /api/items/{id},400,Bad Request,Mixed – 100 Threads 2-86,text,false,,444,1218,1,1,http://localhost:8081/api/items/129,8,0,3
+1763228467429,16,GET /api/items?page,200,OK,Mixed – 50 Threads 1-44,text,true,,16943,144,1,3,http://localhost:8081/api/items?page=16&size=50,16,0,1
+1763228467458,20,GET /api/items?page,200,OK,Mixed – 100 Threads 2-87,text,true,,17918,143,2,2,http://localhost:8081/api/items?page=3&size=50,20,0,1
+1763228467508,5,DELETE /api/items/{id},415,Unsupported Media Type,Mixed – 100 Threads 2-86,,false,,197,218,1,1,http://localhost:8081/api/items/129,5,0,1
+1763228467781,9,POST /api/categories,400,Bad Request,Mixed – 100 Threads 2-86,text,false,,559,1387,2,2,http://localhost:8081/api/categories,8,0,0
+1763228468207,6,POST /api/items,400,Bad Request,Mixed – 100 Threads 2-88,text,false,,444,1215,2,2,http://localhost:8081/api/items,6,0,1
+1763228468248,6,PUT /api/categories/{id},400,Bad Request,Mixed – 100 Threads 2-86,text,false,,559,1390,1,1,http://localhost:8081/api/categories/129,6,0,1
+1763228468866,24,GET /api/items?page,200,OK,Mixed – 100 Threads 2-89,text,true,,16595,143,1,1,http://localhost:8081/api/items?page=4&size=50,24,0,2
+1763228469678,10,PUT /api/items/{id},400,Bad Request,Mixed – 50 Threads 1-46,text,false,,444,1218,1,1,http://localhost:8081/api/items/136,10,0,3
+1763228469932,8,DELETE /api/items/{id},415,Unsupported Media Type,Mixed – 50 Threads 1-46,,false,,197,218,1,1,http://localhost:8081/api/items/136,8,0,2
+1763228470237,8,POST /api/categories,400,Bad Request,Mixed – 50 Threads 1-46,text,false,,559,1387,1,2,http://localhost:8081/api/categories,8,0,0
+1763228470448,26,GET /api/items?page,200,OK,Mixed – 100 Threads 2-92,text,true,,17677,144,1,2,http://localhost:8081/api/items?page=47&size=50,26,0,2
+1763228470534,10,PUT /api/categories/{id},400,Bad Request,Mixed – 50 Threads 1-46,text,false,,559,1390,1,1,http://localhost:8081/api/categories/136,10,0,2
+1763228470821,25,GET /api/items?page,200,OK,Mixed – 50 Threads 1-47,text,true,,17003,144,1,2,http://localhost:8081/api/items?page=67&size=50,25,0,1
+1763228470932,11,POST /api/items,400,Bad Request,Mixed – 100 Threads 2-93,text,false,,444,1215,1,1,http://localhost:8081/api/items,11,0,2
+1763228471605,92,GET /api/items?page,200,OK,Mixed – 100 Threads 2-94,text,true,,18000,144,1,1,http://localhost:8081/api/items?page=70&size=50,91,0,2
+1763228472078,11,POST /api/items,400,Bad Request,Mixed – 50 Threads 1-48,text,false,,444,1215,1,1,http://localhost:8081/api/items,10,0,3
+1763228473121,7,PUT /api/items/{id},400,Bad Request,Mixed – 100 Threads 2-96,text,false,,444,1218,2,3,http://localhost:8081/api/items/144,7,0,2
+1763228473415,8,DELETE /api/items/{id},415,Unsupported Media Type,Mixed – 100 Threads 2-96,,false,,197,218,2,3,http://localhost:8081/api/items/144,8,0,1
+1763228473595,28,GET /api/items?page,200,OK,Mixed – 100 Threads 2-97,text,true,,18376,144,2,3,http://localhost:8081/api/items?page=91&size=50,28,0,1
+1763228473700,22,GET /api/items?page,200,OK,Mixed – 50 Threads 1-49,text,true,,17201,144,1,3,http://localhost:8081/api/items?page=55&size=50,22,0,1
+1763228473952,8,POST /api/categories,400,Bad Request,Mixed – 100 Threads 2-96,text,false,,559,1387,2,2,http://localhost:8081/api/categories,7,0,0
+1763228473966,8,POST /api/items,400,Bad Request,Mixed – 100 Threads 2-98,text,false,,444,1215,2,2,http://localhost:8081/api/items,8,0,2
+1763228474605,5,PUT /api/categories/{id},400,Bad Request,Mixed – 100 Threads 2-96,text,false,,559,1390,2,2,http://localhost:8081/api/categories/144,5,0,1
+1763228474809,25,GET /api/items?page,200,OK,Mixed – 100 Threads 2-99,text,true,,17931,144,1,1,http://localhost:8081/api/items?page=60&size=50,25,0,2
